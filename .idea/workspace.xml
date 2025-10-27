@@ -4,44 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c495bb79-5fee-4237-9514-fcdd0475a175" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/app/(auth)/sign-in/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/(auth)/sign-up/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/_components/Header.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/_components/Hero.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/ai-model/route.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/chats/route.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/frames/route.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/get-all-projects/route.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/projects/route.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/users/route.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/playground/[projectId]/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/playground/_components/ChatSection.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/playground/_components/ElementSettingSection.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/playground/_components/ImageSettingSection.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/playground/_components/PlayGroundHeader.jsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/playground/_components/ViewCodeBlock.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/playground/_components/WebPageTools.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/playground/_components/WebsiteDesign.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/provider.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/workspace/_components/AppHeader.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/workspace/_components/AppSidebar.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/workspace/layout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/workspace/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/workspace/pricing/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/db.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/schema.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/context/OnSaveContext.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/context/UserDetailContext.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/drizzle.config.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/middleware.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/logo.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/app/globals.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/next.config.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+    <list default="true" id="c495bb79-5fee-4237-9514-fcdd0475a175" name="Changes" comment="first commit">
+      <changelist_data name="Rushikesh1 Avachat" email="avachatrushikesh45@gmail.com" automatic="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,6 +13,11 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="Rushikesh1 Avachat &lt;avachatrushikesh45@gmail.com&gt;" />
+      </list>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
@@ -100,11 +69,37 @@
       <option name="presentableId" value="Default" />
       <updated>1759999858787</updated>
       <workItem from="1759999861088" duration="170467000" />
-      <workItem from="1761112657424" duration="51591000" />
+      <workItem from="1761112657424" duration="52118000" />
     </task>
+    <task id="LOCAL-00001" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1761542642985</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761542642985</updated>
+    </task>
+    <task id="LOCAL-00002" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1761542649818</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1761542649818</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CHECK_CODE_CLEANUP_BEFORE_PROJECT_COMMIT" value="true" />
+    <MESSAGE value="Ai Website Generator website" />
+    <MESSAGE value="first commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="first commit" />
+    <option name="OPTIMIZE_IMPORTS_BEFORE_PROJECT_COMMIT" value="true" />
+    <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
+    <option name="REARRANGE_BEFORE_PROJECT_COMMIT" value="true" />
   </component>
 </project>
